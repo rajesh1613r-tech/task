@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ML Classification Project</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.header h1{
+    font-size:3rem;
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:25px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+.section-title{
+    color:#22d3ee;
+    margin-bottom:15px;
+    font-size:1.6rem;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.metric{
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+}
+
+.metric h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#94a3b8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Machine Learning Classification Project</h1>
+        <p>Building and Evaluating Supervised Learning Models</p>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">🎯 Project Goal</h2>
+        <p>
+            Develop and evaluate a supervised machine learning classification
+            model capable of accurately predicting target classes using
+            real-world datasets. The project includes preprocessing,
+            training, testing, cross-validation, model comparison,
+            and performance evaluation.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">📌 Project Requirements</h2>
+        <ul>
+            <li>Data Cleaning and Preprocessing</li>
+            <li>Train-Test Split</li>
+            <li>Feature Scaling</li>
+            <li>Cross Validation</li>
+            <li>Compare Multiple Algorithms</li>
+            <li>Performance Evaluation</li>
+            <li>Visualization and Analysis</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">⚙️ Algorithms Compared</h2>
+
+        <div class="grid">
+
+            <div class="metric">
+                <h3>Logistic Regression</h3>
+                <p>Fast, interpretable and efficient for binary classification.</p>
+            </div>
+
+            <div class="metric">
+                <h3>Random Forest</h3>
+                <p>Powerful ensemble learning technique with high accuracy.</p>
+            </div>
+
+            <div class="metric">
+                <h3>Decision Tree</h3>
+                <p>Easy to understand and visualize classification rules.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">📊 Evaluation Metrics</h2>
+
+        <div class="grid">
+
+            <div class="metric">
+                <h3>Accuracy</h3>
+                <p>Measures overall prediction correctness.</p>
+            </div>
+
+            <div class="metric">
+                <h3>Precision</h3>
+                <p>Measures positive prediction quality.</p>
+            </div>
+
+            <div class="metric">
+                <h3>Recall</h3>
+                <p>Measures ability to identify actual positives.</p>
+            </div>
+
+            <div class="metric">
+                <h3>F1 Score</h3>
+                <p>Balanced measure of Precision and Recall.</p>
+            </div>
+
+            <div class="metric">
+                <h3>ROC-AUC</h3>
+                <p>Measures classification performance across thresholds.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">📦 Deliverables</h2>
+        <ul>
+            <li>Jupyter Notebook with Source Code</li>
+            <li>Data Visualization Graphs</li>
+            <li>Cross Validation Results</li>
+            <li>Performance Metrics Report</li>
+            <li>Final Project Documentation</li>
+        </ul>
+
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Machine Learning Classification Project | Developed by Student</p>
+    </div>
+
+</div>
+
+</body>
+</html>
